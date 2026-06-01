@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    background-image: url(Clima_Image.jpg);
+    background-size: auto 726%;
+    box-shadow: 0 5px 10px rgb(0, 0, 0);
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+}
+.fa-solid.fa-solid.fa-star-of-life {
+    color: white;
+    font-size: 30px;
+}
+#página-button {
+    border: none;
+    background: none;
+}
+.fa-solid.fa-solid.fa-star-of-life:hover {
+    color: blue;
+    cursor: pointer;
+}
+.fa-solid.fa-solid.fa-star-of-life:hover {
+    transform: scale(1.2);
+    transition: ease-in-out 0.5s;
+}
+.fa-solid.fa-solid.fa-star-of-life:active {
+    transform: scale(1);
+    transition: ease-in-out 0.2s;
+}
+#menu-button {
+    border-radius: 5px;
+    border: none;
+    background-color: transparent;
+}
+.barras {
+    background-color: transparent;
+    color: white;
+    font-size: 30px;
+    height: 43px;
+    width: 43px;
+    border: none;   
+    border-radius: 5px;
+    padding: 5px;
+}
+.barras:hover {
+    background-color: transparent;
+    cursor: pointer;
+    transition: ease-in-out 0.3s;
+    transform: scale(1.1);
+}
+.barras:active {
+    transform: scale(1);
+    transition: ease-in-out 0.2s;
+}
+#seção-principal {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 530px;
+    background-color: rgba(72, 255, 72, 0.5);
+    border: none;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 7px 15px rgb(0, 255, 0);
+}
+.botões-Climas {
+    display: flex;
+    margin: 20px;
+}
+#ensolarado-button, #chuvoso-button, #nublado-button, #tempestuoso-button {
+    margin: 10px;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background: none;
+    user-select: none;
+}
+#ensolarado-button {
+    border: 2px solid yellow;
+}
+#chuvoso-button {
+    border: 2px solid rgb(65, 65, 255);
+}
+#nublado-button {
+    border: 2px solid gray;
+}
+#tempestuoso-button {
+    border: 2px solid rgb(30, 0, 170);
+}
+.botões-Climas button:hover {
+    cursor: pointer;
+    transition: ease-in-out 0.3s;
+    transform: scale(1.1);
+}
+.botões-Climas button:active {
+    transform: scale(1);
+    transition: ease-in-out 0.2s;
+}
+#ensolarado-button:hover {
+    background-color: yellow;
+}
+#chuvoso-button:hover {
+    background-color: rgb(65, 65, 255);
+}
+#nublado-button:hover {
+    background-color: gray;
+}
+#tempestuoso-button:hover {
+    background-color: rgb(30, 0, 170);
+}
+#nada-button {
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px 20px;
+    background: none;
+    user-select: none;
+}
+#nada-button:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transition: ease-in-out 0.3s;
+    transform: scale(1.1);
+}
+#nada-button:active {
+    transform: scale(1);
+    transition: ease-in-out 0.2s;
+}
+footer {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer p {
+    font-size: 20px;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: rgb(179, 179, 179);
+}
+footer a {
+    text-decoration: none;
+    color: black;
+}
+footer a:hover {
+    color: white;
+    transition: ease-in-out 0.3s;
+}
